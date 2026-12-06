@@ -61,7 +61,7 @@ services:
         condition: service_healthy
 
   pgadmin:
-    image: dpage/pgadmin4:9.18
+    image: dpage/pgadmin4:9.19
     container_name: polaris-pgadmin
     profiles: ["ui"]
     restart: unless-stopped
