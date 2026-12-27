@@ -157,3 +157,7 @@ Pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) lists the rules ev
 ## License
 
 [MIT](LICENSE) © Satvik Praveen
+
+---
+
+If this was useful, a star helps others find it.
