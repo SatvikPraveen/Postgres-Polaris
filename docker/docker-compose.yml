@@ -48,7 +48,7 @@ services:
       start_period: 30s
 
   adminer:
-    image: adminer:6.3.1
+    image: adminer:6.3.4
     container_name: polaris-adminer
     profiles: ["ui"]
     restart: unless-stopped
@@ -61,7 +61,7 @@ services:
         condition: service_healthy
 
   pgadmin:
-    image: dpage/pgadmin4:9.19
+    image: dpage/pgadmin4:9.20
     container_name: polaris-pgadmin
     profiles: ["ui"]
     restart: unless-stopped
